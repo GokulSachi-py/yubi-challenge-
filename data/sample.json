@@ -1,0 +1,19 @@
+{
+  "bond": {
+    "issue_date": "2023-01-15",
+    "maturity_date": "2028-01-15",
+    "coupon_rate": "0.05",
+    "frequency": 2,
+    "day_count": "ACT/ACT ISDA",
+    "face_value": "1000"
+  },
+  "market": {
+    "settlement_date": "2025-01-15",
+    "yield": "0.045"
+  },
+  "demand": {
+    "reference_price": "1000",
+    "reference_quantity": "10000",
+    "elasticity": "-1.4"
+  }
+}
