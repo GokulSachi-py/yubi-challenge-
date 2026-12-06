@@ -5,12 +5,27 @@ It generates coupon schedules, calculates accrued interest under explicit
 day-count conventions, prices clean and dirty cash flows from a periodic yield,
 solves yield to maturity, and evaluates a constant-elasticity demand curve.
 
+## Repository layout
+
+```text
+yubi-challenge-/
+├── README.md
+├── SUBMISSION.md
+├── Dockerfile
+├── src/
+│   ├── run.py
+│   └── yubi_bond/
+└── tests/
+    ├── sample.json
+    └── test_engine.py
+```
+
 ## Run
 
 Requires Python 3.11 or later. From the repository root, run:
 
 ```powershell
-python run.py data\sample.json
+python src\run.py tests\sample.json
 ```
 
 The command reads one JSON request and writes the result as JSON. No package
@@ -24,7 +39,7 @@ python -m unittest discover -s tests -v
 
 ## Request format
 
-See [data/sample.json](data/sample.json). Rates are decimal fractions (for
+See [tests/sample.json](tests/sample.json). Rates are decimal fractions (for
 example, `0.05` means 5%). The supplied yield is a nominal annual yield
 compounded at the bond's coupon frequency. Prices are per 100 face value by
 default; the sample explicitly uses 1000 face value.

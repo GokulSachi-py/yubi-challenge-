@@ -1,4 +1,4 @@
 FROM python:3.12.8-slim
 WORKDIR /app
 COPY . .
-CMD ["python", "run.py", "data/sample.json"]
+CMD ["python", "src/run.py", "tests/sample.json"]
